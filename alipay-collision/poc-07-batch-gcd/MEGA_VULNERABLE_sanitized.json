@@ -1,0 +1,254 @@
+[
+  {
+    "ip_hash": "6443de67e50dd632",
+    "port": 443,
+    "bits": 1024,
+    "n_prefix": "B39AF10A30767FA263D3B26ABFC84B29...",
+    "p_first_8_digits": "10800209...",
+    "q_first_8_digits": "11677837...",
+    "verification_hash": "6b3c1f69d832f5e1ef0dcfc85b2f8a1d"
+  },
+  {
+    "ip_hash": "e73a33452bb8b4f6",
+    "port": 443,
+    "bits": 1024,
+    "n_prefix": "B39AF10A30767FA263D3B26ABFC84B29...",
+    "p_first_8_digits": "10800209...",
+    "q_first_8_digits": "11677837...",
+    "verification_hash": "0f947611b4ea70af05c946c6cc79adce"
+  },
+  {
+    "ip_hash": "baaf97ab4c98542d",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "DA6555428EBAE011C2E1A7D523944CDD...",
+    "p_first_8_digits": "10484346...",
+    "q_first_8_digits": "10909900...",
+    "verification_hash": "7ed328f3dc7f58dc81e7f4aac5e07a60"
+  },
+  {
+    "ip_hash": "91ef4ab8ae286e13",
+    "port": 10443,
+    "bits": 512,
+    "n_prefix": "C9D0499AE4F618F0C36CBB8FC88284A1...",
+    "p_first_8_digits": "11089293...",
+    "q_first_8_digits": "95315696...",
+    "verification_hash": "d4695fb6730eb7526ed88e544b6e1fb5"
+  },
+  {
+    "ip_hash": "35eabb320c4c9624",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "BDCBEC81A2D3D0887B23A75616D983AE...",
+    "p_first_8_digits": "91267687...",
+    "q_first_8_digits": "10891536...",
+    "verification_hash": "0e46cfca6ec2e411d892bba62f362228"
+  },
+  {
+    "ip_hash": "22e5aee65296013f",
+    "port": 4433,
+    "bits": 512,
+    "n_prefix": "B79FE8B50CAFE4C2A701C32FF8094CB6...",
+    "p_first_8_digits": "94665066...",
+    "q_first_8_digits": "10159189...",
+    "verification_hash": "d3dc0ed0d3249be2b79b5762ebd27830"
+  },
+  {
+    "ip_hash": "3f5d823d6720103f",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "A4DF753A984E9E9DE216431B0814E987...",
+    "p_first_8_digits": "97423970...",
+    "q_first_8_digits": "88634178...",
+    "verification_hash": "3144043c10a2a1cbca6f61b95be752fa"
+  },
+  {
+    "ip_hash": "08ce9d221d083b90",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "E0E602AAEBD3BCDE0E68F701EABA2BD7...",
+    "p_first_8_digits": "10484346...",
+    "q_first_8_digits": "11234738...",
+    "verification_hash": "2c9b9dda995a425dbc0db19866ad71ab"
+  },
+  {
+    "ip_hash": "db87690d41222aca",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "C769AE3626BBF6B2D02FE7C0881337C8...",
+    "p_first_8_digits": "98615608...",
+    "q_first_8_digits": "10590713...",
+    "verification_hash": "e67da9a0d4f0f56d7bf0b3f832444ad3"
+  },
+  {
+    "ip_hash": "eee6962397f7d82c",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "D0F5E4E9DC289440FF1CAB511A1F1BA1...",
+    "p_first_8_digits": "11104347...",
+    "q_first_8_digits": "98557352...",
+    "verification_hash": "75bd0d750561a5cbcf8c00d95a15140d"
+  },
+  {
+    "ip_hash": "8f4fc2062eb29f0d",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "A7A8278941C71EBD6B4F46CAA94EAD7B...",
+    "p_first_8_digits": "91267687...",
+    "q_first_8_digits": "96210412...",
+    "verification_hash": "809144f862c2e7167f80c32295338127"
+  },
+  {
+    "ip_hash": "84619d3dad2b96dd",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "E8155F039C8C9BD238B8278F367D5E5E...",
+    "p_first_8_digits": "11104347...",
+    "q_first_8_digits": "10946341...",
+    "verification_hash": "c2b18410ca2e3355b1876e5898c68314"
+  },
+  {
+    "ip_hash": "ea5a2f18082fa7ed",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "B988E4D03F95B04C3241F70D24EAB681...",
+    "p_first_8_digits": "91267687...",
+    "q_first_8_digits": "10646969...",
+    "verification_hash": "f3a17269596ceb9cdde903fdd03a3ed9"
+  },
+  {
+    "ip_hash": "671467b938e39493",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "9BD3D732308EFC798CA172B6BBA4795B...",
+    "p_first_8_digits": "91267687...",
+    "q_first_8_digits": "89422102...",
+    "verification_hash": "d10f2666e75de62ce31e8ac5ae5f3580"
+  },
+  {
+    "ip_hash": "778d206bbf5e4fac",
+    "port": 10443,
+    "bits": 512,
+    "n_prefix": "C2EFF7C1E52E0E345CFEEAFB10C4520D...",
+    "p_first_8_digits": "11089293...",
+    "q_first_8_digits": "92068073...",
+    "verification_hash": "d4bfb95a046a156b82e282f53a234444"
+  },
+  {
+    "ip_hash": "30eea18a6006a6e8",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "CD71D5E803D267CA46F0B130761F8E1F...",
+    "p_first_8_digits": "98615608...",
+    "q_first_8_digits": "10911062...",
+    "verification_hash": "c36f37c519daf5a5cc39018e2730c85d"
+  },
+  {
+    "ip_hash": "0a8da826e2a77d4c",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "CF2D52873CBBAF2FA0F175E3D962BE90...",
+    "p_first_8_digits": "11104347...",
+    "q_first_8_digits": "97716163...",
+    "verification_hash": "564d77b25f4f89ba6a97d608befef4af"
+  },
+  {
+    "ip_hash": "8243686f4ca9ac62",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "C4E2CC74AF81A85BD77ACC96F6727655...",
+    "p_first_8_digits": "91267687...",
+    "q_first_8_digits": "11298361...",
+    "verification_hash": "b91241210cd07a274b025414b8576432"
+  },
+  {
+    "ip_hash": "ad125e7523dedaa6",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "B9A8D710AD22ECF8A403AEFCEB6E751B...",
+    "p_first_8_digits": "91267687...",
+    "q_first_8_digits": "10654130...",
+    "verification_hash": "04e16f25b06ba2c00acfcefc7ac6cdaf"
+  },
+  {
+    "ip_hash": "51cf78790e10560b",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "9EF27C6A16D5A5B58F035769CC315EF1...",
+    "p_first_8_digits": "91267687...",
+    "q_first_8_digits": "91212357...",
+    "verification_hash": "1655a0e3c18903f66467d2db9d9a0fdd"
+  },
+  {
+    "ip_hash": "d3840eb2231dc6a1",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "C35521374FF7CDD3C97F7B1F4E1B727F...",
+    "p_first_8_digits": "91267687...",
+    "q_first_8_digits": "11209219...",
+    "verification_hash": "84add36aba01443aa3c5b4bde5c6e3a6"
+  },
+  {
+    "ip_hash": "d22845ca39d54926",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "C4B082D13B397A5BE57101E78F08E2EF...",
+    "p_first_8_digits": "97423970...",
+    "q_first_8_digits": "10573850...",
+    "verification_hash": "7e4acc8fef57e4cde816d4547a59c37b"
+  },
+  {
+    "ip_hash": "68605ba97be6418a",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "B6B27B7C2C34CD529F4231EC3CABF274...",
+    "p_first_8_digits": "97423970...",
+    "q_first_8_digits": "98216369...",
+    "verification_hash": "d872ed30b4722b7e8bf7d33cf3b75f45"
+  },
+  {
+    "ip_hash": "c35b417a68ddc62d",
+    "port": 8443,
+    "bits": 512,
+    "n_prefix": "B644DAD08C03DA4117B0AC0BF31E19BA...",
+    "p_first_8_digits": "94665066...",
+    "q_first_8_digits": "10084184...",
+    "verification_hash": "d584fe7a20894e712ade10f83d3b8f9a"
+  },
+  {
+    "ip_hash": "baeaa41527371bce",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "DBAD265EA14429117DE1E4C94E94ADF8...",
+    "p_first_8_digits": "10484346...",
+    "q_first_8_digits": "10973869...",
+    "verification_hash": "1be9445c0507e79007e480a7b0f1b973"
+  },
+  {
+    "ip_hash": "5163d9bade7b831a",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "AC9261BF8BC1611FA5063C4223B86F92...",
+    "p_first_8_digits": "91267687...",
+    "q_first_8_digits": "99030872...",
+    "verification_hash": "1c1c83fe7ecaee5dfd57be68294136cd"
+  },
+  {
+    "ip_hash": "b283d55df6ac2713",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "CEE7B00197765F0A0B372B4D39C60336...",
+    "p_first_8_digits": "11089293...",
+    "q_first_8_digits": "97720345...",
+    "verification_hash": "c06f42d5b3b7ae5245caac96a626fe1a"
+  },
+  {
+    "ip_hash": "b8210a534050896b",
+    "port": 443,
+    "bits": 512,
+    "n_prefix": "C8CA9303B94BBC28FA18B79FCA5DB845...",
+    "p_first_8_digits": "11089293...",
+    "q_first_8_digits": "94832859...",
+    "verification_hash": "ac80ad41dd4672081234863c3c95a66a"
+  }
+]

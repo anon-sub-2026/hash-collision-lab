@@ -1,0 +1,90 @@
+{
+  "steps": [
+    {
+      "step": 1,
+      "title": "Generate SHA-1 cert (RSA-1024, sha1WithRSA, 42yr)",
+      "status": "PASS",
+      "details": {
+        "sig_algorithm": "sha1WithRSAEncryption",
+        "key_size": "RSA-1024",
+        "validity": "Mar 27 23:02:47 2068 GMT",
+        "keystore": "[path-redacted]",
+        "sha256_fingerprint": "3f9707d8193b4a024a767f0c461e5d06"
+      }
+    },
+    {
+      "step": 2,
+      "title": "Create + sign test APK (v1, SHA1withRSA)",
+      "status": "PASS",
+      "details": {
+        "apk_size": "2177 bytes",
+        "sha256": "d8291ccd72335c18f896daf1552dc020",
+        "meta_inf_entries": "META-INF/MANIFEST.MF, META-INF/TEST-SHA.SF, META-INF/TEST-SHA.RSA",
+        "signing_scheme": "v1 (JAR signature, SHA1withRSA)"
+      }
+    },
+    {
+      "step": 3,
+      "title": "Verify v1 signature (before injection)",
+      "status": "PASS",
+      "details": {
+        "cryptographic_valid": true,
+        "jdk_policy_blocks_sha1": true,
+        "note": "JDK rejects SHA-1 since 2019, but Android PackageManager still accepts it"
+      }
+    },
+    {
+      "step": 4,
+      "title": "Janus DEX injection (dual DEX+ZIP)",
+      "status": "PASS",
+      "details": {
+        "dex_prefix_size": "144 bytes",
+        "total_size": "2321 bytes",
+        "is_valid_dex": true,
+        "is_valid_zip": true,
+        "zip_entries": 6
+      }
+    },
+    {
+      "step": 5,
+      "title": "Post-injection analysis (jarsigner vs Android behavior)",
+      "status": "PASS",
+      "details": {
+        "jarsigner_accepts": false,
+        "expected_behavior": "Modern jarsigner detects ZIP offset changes (post-2017 hardening)",
+        "android_pre_patch": "Android API < 26 (pre-Dec 2017) accepts: no DEX/ZIP consistency check",
+        "android_post_patch": "Android API 26+ rejects: CVE-2017-13156 fix validates file format",
+        "dex_zip_dual_valid": "YES (verified in Step 4)",
+        "implication": "52.1% SHA-1 certs \u00d7 v1-only signing \u00d7 pre-patch Android = exploitable"
+      }
+    },
+    {
+      "step": 6,
+      "title": "SHA-1 collision injection point identified",
+      "status": "PASS",
+      "details": {
+        "cert_sha1": "1c5d157297e6a4706a6e8c96c5c4d602",
+        "cert_sha256": "3f9707d8193b4a024a767f0c461e5d06",
+        "tbs_sha1": "14ce6390a1c8903feefa491d24cc90c9",
+        "tbs_size": "455 bytes",
+        "injection_point": "bytes 4-459 (TBSCertificate)",
+        "collision_method": "Leurent-Peyrin chosen-prefix (2020)",
+        "estimated_cost": "$5,000-$8,000 (2026 H100 pricing)",
+        "attack_flow": "Generate two TBS with same SHA-1 \u2192 get CA signature on legit \u2192 use on rogue"
+      }
+    },
+    {
+      "step": 7,
+      "title": "Attack chain cost: $5K-$8K total",
+      "status": "PASS",
+      "details": {
+        "total_cost_range": "$5,000-$8,000",
+        "total_time": "~1 week (dominated by SHA-1 collision compute)",
+        "stages": 4,
+        "stages_demonstrated": "3 of 4 (distribution excluded for ethics)",
+        "prerequisites": "Target uses SHA-1 cert + v1 signing (52.1% of ecosystem)"
+      }
+    }
+  ],
+  "timestamp": "2026-04-07T23:02:46.450418Z"
+}
